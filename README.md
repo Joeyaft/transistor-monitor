@@ -49,7 +49,7 @@ Neural networks:
 - Ran the bench tests below
 - Found and fixed two faults in an LM358P op amp circuit with the oscilloscope and a multimeter
 
-The code was written with Claude, an AI coding assistant.
+The code was vibe coded with Claude, an AI coding assistant.
 
 ## What it does
 
